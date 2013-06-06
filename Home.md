@@ -3,6 +3,16 @@ Welcome to the jqueryui_btechco_tree wiki!!
 ### Introduction
 We all know that [jQuery-ui](http://jqueryui.com/) being a popular rendering framework supports only basic controls. Many of the controls that we use in web domain are still missing. Once such control is tree control and In order to expand the control set of jQuery-ui, this tree control is created which is compatible with jQuery-ui.
 
+### Features
+1. Supported on all jQuery compliant browsers.
+2. Supported compliance with jQuery-ui.
+3. Supports both JSON / XML data objects.
+4. Supports data in both linear and hierarchy format.
+5. Exposes various events for advance level programming.
+6. Capability to change the [icons](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html). The programmer can change the collapse, expand, item, add, remove icons for the complete tree. The plugin also supports feature to change the icon at a specific node level.
+7. Expand / Collapse tree.
+8. Show / Hide buttons like add, remove and checkbox for a specific node or for complete tree. A custom message can also be specified in case of removing a node.
+
 ### Important links
 1. [Documentation] (https://github.com/btechco/jqueryui_btechco_tree/wiki/Documentation)
 2. [Bugs] (https://github.com/btechco/jqueryui_btechco_tree/wiki/Bugs)
