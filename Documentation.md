@@ -52,4 +52,4 @@ S.No. 	| Attribute Name	| Type		| Description
 1		| id				| int		| The id of the node.
 2		| name				| string	| This is the text of the node.
 3		| href				| url		| This is a url link on the node.
-4		| parentId			| int		| This is the parent's id to the node. In case of root node, this id will be 0. *Note: This needs to be specified only in case of Hierarchy data format.*
+4		| parentid			| int		| This is the parent's id to the node. In case of root node, this id will be 0. *Note: This needs to be specified only in case of Hierarchy data format.*
