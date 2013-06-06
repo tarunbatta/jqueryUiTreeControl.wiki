@@ -12,6 +12,7 @@ We all know that [jQuery-ui](http://jqueryui.com/) being a popular rendering fra
 6. Capability to change the [icons](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html). The programmer can change the collapse, expand, item, add, remove icons for the complete tree. The plugin also supports feature to change the icon at a specific node level.
 7. Expand / Collapse tree.
 8. Show / Hide buttons like add, remove and checkbox for a specific node or for complete tree. A custom message can also be specified in case of removing a node.
+9. Highlights the selected node with user specified class.
 
 ### Important links
 1. [Documentation] (https://github.com/btechco/jqueryui_btechco_tree/wiki/Documentation)
