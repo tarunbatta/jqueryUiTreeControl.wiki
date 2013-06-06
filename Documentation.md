@@ -12,7 +12,7 @@
 
 ### Event Details
 S.No. | Name of Event          | Signature                               |Details
-------|------------------------|-----------------------------------------|----------------------------------------------------------------------------------------------------------------------
+------|------------------------|-----------------------------------------|------------------------------------------------------------------------------------------------------
   1   | onstart                | function()                              |this event is fired on the start of the plugin.
   2   | onprocessingstart      | function()                              |this event is fired before the processing of data is to be started. At this stage the data is fetched from the source.
   3   | onbeforedataconversion | function()                              | this event is fired before the data is converted into internal format.
