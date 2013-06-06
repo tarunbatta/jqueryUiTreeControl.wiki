@@ -7,16 +7,17 @@ S.No. 	| Property Name			| Type					| Description
 4		| dataset				| object (json / xml)	| Should be specified only in case a local json/xml object is used to populate data in tree.
 5		| datatype				| enum					| Specifies whether the type of data is either json or xml. Possible values are $treedatatype.Json and $treedatatype.Xml.
 6		| dataformat			| enum					| Specifies the format of the data. Linear data should specify the parentId in the node, but the same is not required in Hierarchy as the parent-child relationship is already established. Possible values are $treedataformat.Linear and $treedataformat.Hierarchy.
-7		| collapse_carat_class	| string				| Class to be used for Collapse node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-8		| expand_carat_class	| string				| Class to be used for Expand node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-9		| item_carat_class		| string				| Class to be used for item node with no child. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+7		| class_node_collapse	| string				| Class to be used for Collapse node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+8		| class_node_expand		| string				| Class to be used for Expand node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+9		| class_node_item		| string				| Class to be used for item node with no child. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
 10		| collapse_tree			| boolean				| Whether to collapse the complete tree.
-11		| node_highlight		| string				| Class to be used for highlighting selected node.
-12		| add_node_class		| string				| Class to be used for add node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-13		| remove_node_class		| string				| Class to be used for remove node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-14		| show_node_add			| boolean				| Whether to show add button for a node.
-15		| show_node_remove		| boolean				| Whether to show remove button for a node.
-16		| node_remove_message	| string				| The confirm message to be displayed before deleting the node.
+11		| class_node_highlight	| string				| Class to be used for highlighting selected node.
+12		| class_node_add		| string				| Class to be used for add node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+13		| class_node_remove		| string				| Class to be used for remove node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+14		| show_button_check		| boolean				| Whether to show checkbox for a node.
+15		| show_node_add			| boolean				| Whether to show add button for a node.
+16		| show_node_remove		| boolean				| Whether to show remove button for a node.
+17		| node_remove_message	| string				| The confirm message to be displayed before deleting the node.
 
 ### Event execution Life Cycle
 1. onstart
@@ -51,5 +52,10 @@ S.No. 	| Attribute Name	| Type		| Description
 --------|-------------------|-----------|--------------------------
 1		| id				| int		| The id of the node.
 2		| name				| string	| This is the text of the node.
-3		| href				| url		| This is a url link on the node.
-4		| parentid			| int		| This is the parent's id to the node. In case of root node, this id will be 0. *Note: This needs to be specified only in case of Hierarchy data format.*
+3		| parentid			| int		| This is the parent's id to the node. In case of root node, this id will be 0. *Note: This needs to be specified only in case of Hierarchy data format.*
+4		| href				| url		| This is a url link on the node.
+5		| target			| string	| In case using the url attribute , the target can be set for the url (example, "_blank").  
+5		| buttoncheck		| boolean	| Whether to show checkbox at node level. This property overrides the show_button_check property at plugin level.
+5		| buttonadd			| boolean	| Whether to show add button at node level. This property overrides the show_button_add property at plugin level.
+5		| buttonremove		| boolean	| Whether to show remove button at node level. This property overrides the show_button_remove property at plugin level.
+5		| classnodeicon		| string	| Class to be specified for a node icon. This property overrides the class property at plugin level. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
