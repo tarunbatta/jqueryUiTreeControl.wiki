@@ -1,22 +1,22 @@
 ### Properties
-S.No. 	| Property Name			| Type							| Description
---------|-----------------------|-------------------------------|--------------------------
-1		| containerid			| string						| The container div where the tree control needs to be populated.
-2		| url					| string						| In case where the data source for the tree is either a external file / page / service, the url or path needs to be specified.
-3		| async					| boolean 						| Only in case url is specified, where the service call would be 
-4		| dataset				| object (json / xml)			| Should be specified only in case a local json/xml object is used to populate data in tree.
-5		| datatype				| enum	(Json / Xml)			| Specifies whether the type of data is either json or xml.
-6		| dataformat			| enum	(Linear / Hierarchy)	| Specifies the format of the data. Linear data should specify the parentId in the node, but the same is not required in Hierarchy as the parent-child relationship is already established.
-7		| collapse_carat_class	| string						| Class to be used for Collapse node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-8		| expand_carat_class	| string						| Class to be used for Expand node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-9		| item_carat_class		| string						| Class to be used for item node with no child. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-10		| collapse_tree			| boolean						| Whether to collapse the complete tree.
-11		| node_highlight		| string						| Class to be used for highlighting selected node.
-12		| add_node_class		| string						| Class to be used for add node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-13		| remove_node_class		| string						| Class to be used for remove node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-14		| show_node_add			| boolean						| Whether to show add button for a node.
-15		| show_node_remove		| boolean						| Whether to show remove button for a node.
-16		| node_remove_message	| string						| The confirm message to be displayed before deleting the node.
+S.No. 	| Property Name			| Type					| Description
+--------|-----------------------|-----------------------|--------------------------
+1		| containerid			| string				| The container div where the tree control needs to be populated.
+2		| url					| string				| In case where the data source for the tree is either a external file / page / service, the url or path needs to be specified.
+3		| async					| boolean 				| Only in case url is specified, where the service call would be 
+4		| dataset				| object (json / xml)	| Should be specified only in case a local json/xml object is used to populate data in tree.
+5		| datatype				| enum					| Specifies whether the type of data is either json or xml. Possible values are $treedatatype.Json and $treedatatype.Xml.
+6		| dataformat			| enum					| Specifies the format of the data. Linear data should specify the parentId in the node, but the same is not required in Hierarchy as the parent-child relationship is already established. Possible values are $treedataformat.Linear and $treedataformat.Hierarchy.
+7		| collapse_carat_class	| string				| Class to be used for Collapse node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+8		| expand_carat_class	| string				| Class to be used for Expand node. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+9		| item_carat_class		| string				| Class to be used for item node with no child. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+10		| collapse_tree			| boolean				| Whether to collapse the complete tree.
+11		| node_highlight		| string				| Class to be used for highlighting selected node.
+12		| add_node_class		| string				| Class to be used for add node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+13		| remove_node_class		| string				| Class to be used for remove node button. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+14		| show_node_add			| boolean				| Whether to show add button for a node.
+15		| show_node_remove		| boolean				| Whether to show remove button for a node.
+16		| node_remove_message	| string				| The confirm message to be displayed before deleting the node.
 
 ### Event execution Life Cycle
 1. onstart
@@ -49,7 +49,7 @@ S.No. 	| Event Name				| Signature									| Description
 ### Node Data-Structure
 S.No. 	| Attribute Name	| Type		| Description
 --------|-------------------|-----------|--------------------------
-1		| id				| int		| 
-2		| name				| string	| 
-3		| href				| url		| 
-4		| parentId			| int		| 
+1		| id				| int		| The id of the node.
+2		| name				| string	| This is the text of the node.
+3		| href				| url		| This is a url link on the node.
+4		| parentId			| int		| This is the parent's id to the node. In case of root node, this id will be 0. *Note: This needs to be specified only in case of Hierarchy data format.*
