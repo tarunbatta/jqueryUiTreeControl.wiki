@@ -55,7 +55,7 @@ S.No. 	| Attribute Name	| Type		| Description
 3		| parentid			| int		| This is the parent's id to the node. In case of root node, this id will be 0. *Note: This needs to be specified only in case of Hierarchy data format.*
 4		| href				| url		| This is a url link on the node.
 5		| target			| string	| In case using the url attribute , the target can be set for the url (example, "_blank").  
-5		| buttoncheck		| boolean	| Whether to show checkbox at node level. This property overrides the show_button_check property at plugin level.
-5		| buttonadd			| boolean	| Whether to show add button at node level. This property overrides the show_button_add property at plugin level.
-5		| buttonremove		| boolean	| Whether to show remove button at node level. This property overrides the show_button_remove property at plugin level.
-5		| classnodeicon		| string	| Class to be specified for a node icon. This property overrides the class property at plugin level. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+6		| buttoncheck		| boolean	| Whether to show checkbox at node level. This property overrides the show_button_check property at plugin level.
+7		| buttonadd			| boolean	| Whether to show add button at node level. This property overrides the show_button_add property at plugin level.
+8		| buttonremove		| boolean	| Whether to show remove button at node level. This property overrides the show_button_remove property at plugin level.
+9		| classnodeicon		| string	| Class to be specified for a node icon. This property overrides the class property at plugin level. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
