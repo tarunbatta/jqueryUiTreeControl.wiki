@@ -59,3 +59,161 @@ S.No. 	| Attribute Name	| Type		| Description
 7		| buttonadd			| boolean	| Whether to show add button at node level. This property overrides the show_button_add property at plugin level.
 8		| buttonremove		| boolean	| Whether to show remove button at node level. This property overrides the show_button_remove property at plugin level.
 9		| classnodeicon		| string	| Class to be specified for a node icon. This property overrides the class property at plugin level. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+
+### Examples of Input Data to Tree
+1. JSON - Linear
+```
+[
+    {
+        "root": [
+            {
+                "id": 1,
+                "name": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+                "parentid": 0,
+                "href": "http://google.com"
+            },
+            {
+                "id": 2,
+                "name": "Proin dignissim commodo elit, quis pretium metus volutpat at.",
+                "parentid": 1
+            },
+            {
+                "id": 3,
+                "name": "Quisque tempor dui in magna ullamcorper ornare.",
+                "parentid": 1
+            },
+            {
+                "id": 4,
+                "name": "Morbi malesuada lorem dignissim sapien molestie varius.",
+                "parentid": 2
+            },
+            {
+                "id": 5,
+                "name": "Integer et justo ac nunc viverra elementum vitae at eros.",
+                "parentid": 3
+            },
+            {
+                "id": 6,
+                "name": "In feugiat ante sit amet orci pulvinar sit amet vehicula enim ornare.",
+                "parentid": 4
+            },
+            {
+                "id": 7,
+                "name": "Cras at orci turpis, sed sodales velit.",
+                "parentid": 0
+            },
+            {
+                "id": 8,
+                "name": "Cras scelerisque urna vel mi condimentum ac feugiat libero iaculis.",
+                "parentid": 7
+            },
+            {
+                "id": 9,
+                "name": "Ut pharetra sem non est facilisis iaculis.",
+                "parentid": 7
+            },
+            {
+                "id": 10,
+                "name": "Praesent venenatis ante iaculis enim semper iaculis.",
+                "parentid": 1
+            }
+        ]
+    }
+]
+```
+2. JSON - Hierarchy
+```
+[
+    {
+        "root": [
+            {
+                "id": 1,
+                "name": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+                "href": "http://google.com",
+                "childnodes": [
+                    {
+                        "id": 2,
+                        "name": "Proin dignissim commodo elit, quis pretium metus volutpat at.",
+                        "childnodes": [
+                            {
+                                "id": 4,
+                                "name": "Morbi malesuada lorem dignissim sapien molestie varius.",
+                                "childnodes": [
+                                    {
+                                        "id": 6,
+                                        "name": "In feugiat ante sit amet orci pulvinar sit amet vehicula enim ornare."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 3,
+                        "name": "Quisque tempor dui in magna ullamcorper ornare.",
+                        "childnodes": [
+                            {
+                                "id": 5,
+                                "name": "Integer et justo ac nunc viverra elementum vitae at eros."
+                            }
+                        ]
+                    },
+                    {
+                        "id": 10,
+                        "name": "Praesent venenatis ante iaculis enim semper iaculis.",
+                        "childnodes": null
+                    }
+                ]
+            },
+			{
+                "id": 7,
+                "name": "Cras at orci turpis, sed sodales velit.",
+                "childnodes": [
+                    {
+                        "id": 8,
+                        "name": "Cras scelerisque urna vel mi condimentum ac feugiat libero iaculis."
+                    },
+                    {
+                        "id": 9,
+                        "name": "Ut pharetra sem non est facilisis iaculis."
+                    }
+                ]
+            }
+        ]
+    }
+]
+```
+3. XML - Linear
+```
+<root>
+  <node id='1' name='Lorem ipsum dolor sit amet, consectetur adipiscing elit.' parentid='0' href='http://google.com' />
+  <node id='2' name='Proin dignissim commodo elit, quis pretium metus volutpat at.' parentid='1' />
+  <node id='3' name='Quisque tempor dui in magna ullamcorper ornare.' parentid='1' buttonadd='false'/>
+  <node id='4' name='Morbi malesuada lorem dignissim sapien molestie varius.' parentid='2' buttonremove='false'/>
+  <node id='5' name='Integer et justo ac nunc viverra elementum vitae at eros.' parentid='3' />
+  <node id='6' name='In feugiat ante sit amet orci pulvinar sit amet vehicula enim ornare.' parentid='4' />
+  <node id='7' name='Cras at orci turpis, sed sodales velit.' parentid='0' href='https://github.com' target='_blank' buttoncheck='true' buttonadd='false' buttonremove='false' classnodeicon='ui-icon-star'/>
+  <node id='8' name='Cras scelerisque urna vel mi condimentum ac feugiat libero iaculis.' parentid='7' />
+  <node id='9' name='Ut pharetra sem non est facilisis iaculis.' parentid='7' classnodeicon='ui-icon-lightbulb' buttoncheck='true'/>
+  <node id='10' name='Praesent venenatis ante iaculis enim semper iaculis.' parentid='1' buttoncheck='true' />
+</root>
+```
+4. XML - Hierarchy
+```
+<root>
+  <node id='1' name='Lorem ipsum dolor sit amet, consectetur adipiscing elit.' href='http://google.com'>
+    <node id='2' name='Proin dignissim commodo elit, quis pretium metus volutpat at.'>
+      <node id='4' name='Morbi malesuada lorem dignissim sapien molestie varius.'>
+        <node id='6' name='In feugiat ante sit amet orci pulvinar sit amet vehicula enim ornare.'></node>
+      </node>
+    </node>
+    <node id='3' name='Quisque tempor dui in magna ullamcorper ornare.'>
+      <node id='5' name='Integer et justo ac nunc viverra elementum vitae at eros.'></node>
+    </node>
+    <node id='10' name='Praesent venenatis ante iaculis enim semper iaculis.'></node>
+  </node>
+  <node id='7' name='Cras at orci turpis, sed sodales velit.'>
+    <node id='8' name='Cras scelerisque urna vel mi condimentum ac feugiat libero iaculis.'></node>
+    <node id='9' name='Ut pharetra sem non est facilisis iaculis.'></node>
+  </node>
+</root>
+```
