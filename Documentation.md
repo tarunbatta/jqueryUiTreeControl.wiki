@@ -19,6 +19,13 @@ S.No. 	| Property Name			| Type					| Description
 16		| show_node_remove		| boolean				| Whether to show remove button for a node.
 17		| node_remove_message	| string				| The confirm message to be displayed before deleting the node.
 
+### Methods
+S.No. 	| Method Name		| Parameter		| Description
+--------|-------------------|---------------|--------------------------
+1		| Expand			| 				| Expands the root node.
+2		| Collapse			| 				| Collapse the root node.
+3		| Toggle			| 				| Toggles the root node.
+
 ### Event execution Life Cycle
 1. onstart
 2. onprocessingstart
