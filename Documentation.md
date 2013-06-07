@@ -59,6 +59,7 @@ S.No. 	| Attribute Name	| Type		| Description
 7		| buttonadd			| boolean	| Whether to show add button at node level. This property overrides the show_button_add property at plugin level.
 8		| buttonremove		| boolean	| Whether to show remove button at node level. This property overrides the show_button_remove property at plugin level.
 9		| classnodeicon		| string	| Class to be specified for a node icon. This property overrides the class property at plugin level. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
+9		| isdisabled		| boolean	| Specifies whether to disable the checkbox. This attribute can only be used along with buttoncheck attribute.
 
 ### Examples of Input Data to Tree
 1. JSON - Linear
@@ -191,10 +192,10 @@ S.No. 	| Attribute Name	| Type		| Description
   <node id='4' name='Morbi malesuada lorem dignissim sapien molestie varius.' parentid='2' buttonremove='false'/>
   <node id='5' name='Integer et justo ac nunc viverra elementum vitae at eros.' parentid='3' />
   <node id='6' name='In feugiat ante sit amet orci pulvinar sit amet vehicula enim ornare.' parentid='4' />
-  <node id='7' name='Cras at orci turpis, sed sodales velit.' parentid='0' href='https://github.com' target='_blank' buttoncheck='true' buttonadd='false' buttonremove='false' classnodeicon='ui-icon-star'/>
-  <node id='8' name='Cras scelerisque urna vel mi condimentum ac feugiat libero iaculis.' parentid='7' />
+  <node id='7' name='Cras at orci turpis, sed sodales velit.' parentid='0' buttoncheck='true' buttonadd='false' buttonremove='false' classnodeicon='ui-icon-star'/>
+  <node id='8' name='Cras scelerisque urna vel mi condimentum ac feugiat libero iaculis.' parentid='7' href='https://github.com' target='_blank' />
   <node id='9' name='Ut pharetra sem non est facilisis iaculis.' parentid='7' classnodeicon='ui-icon-lightbulb' buttoncheck='true'/>
-  <node id='10' name='Praesent venenatis ante iaculis enim semper iaculis.' parentid='1' buttoncheck='true' />
+  <node id='10' name='Praesent venenatis ante iaculis enim semper iaculis.' parentid='1' buttoncheck='true' isdisabled='true' />
 </root>
 ```
 4. XML - Hierarchy
