@@ -1,8 +1,4 @@
-Welcome to the jqueryui_btechco_tree wiki!!
-
-### Introduction
-We all know that [jQuery-ui](http://jqueryui.com/) being a popular rendering framework supports only basic controls. Many of the controls that we use in web domain are still missing. Once such control is tree control and In order to expand the control set of jQuery-ui, this tree control is created which is compatible with jQuery-ui.
-
+### Snapshot
 ![BTechCo Tree Image](http://3.bp.blogspot.com/-8t4rCO1nc18/UbEgIzLWfgI/AAAAAAAATR4/2HNnKw_MT_M/s1600/jqueryui_btechco_tree.png)
 
 ### Features
@@ -15,12 +11,6 @@ We all know that [jQuery-ui](http://jqueryui.com/) being a popular rendering fra
 7. Expand / Collapse tree.
 8. Show / Hide buttons like add, remove and checkbox for a specific node or for complete tree. A custom message can also be specified in case of removing a node.
 9. Highlights the selected node with user specified class.
-
-### Important links
-1. [Code] (https://github.com/btechco/jqueryui_btechco_tree)
-2. [Documentation] (https://github.com/btechco/jqueryui_btechco_tree/wiki/Documentation)
-3. [Bugs] (https://github.com/btechco/jqueryui_btechco_tree/wiki/Bugs)
-4. [Feature Request] (https://github.com/btechco/jqueryui_btechco_tree/wiki/Feature-Request)
 
 ### How to use
 1. Add jQuery file in your solution.
