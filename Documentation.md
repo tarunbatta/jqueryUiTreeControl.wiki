@@ -46,6 +46,13 @@ S.No. 	| Event Name				| Signature									| Description
 10		| onend						| function()								| this event is fired at the end of the plugin.
 11		| onprocessingerror			| function(xhr, ajaxOptions, thrownError)	| this event is fired when an error has been encountered while fetching data for the tree. The parameter, "xhr" is the XmlHttpRequest object; and "ajaxOptions" is the ajax options object; and "thrownError" is the error object.
 12		| onselectednode			| function(node, sender)					| this event is fired when a node is selected from the tree. The parameter "node" in this function is the selected node element in the tree. The parameter "sender" is the event object.
+13		| onbeforeaddnode			| function()								| this event is fired before a node is added.
+14		| onafteraddnode			| function()								| this event is fired after a node is added.
+15		| onbeforeremovenode		| function()								| this event is fired before a node is removed.
+16		| onafterremovenode			| function()								| this event is fired after a node is removed.
+17		| onaddnode					| function(node, sender)					| this event is fired when is node is to be added. The parameter "node" in this function is the selected node element in the tree. The parameter "sender" is the event object.
+18		| onremovenode				| function(id, node, sender)				| this event is fired when a node is to be removed. The parameter "id" is the unique identifier on the noe, "node" in this function is the selected node element in the tree and "sender" is the event object.
+19		| onnodecheckselected		| function(id, node, sender)				| this event is fired when checkbox for a node is selected. The parameter "id" is the unique identifier on the noe, "node" in this function is the selected node element in the tree and "sender" is the event object.
 
 ### Node Data-Structure
 S.No. 	| Attribute Name	| Type		| Description
