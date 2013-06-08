@@ -12,6 +12,8 @@
 8. Show / Hide buttons like add, remove and checkbox for a specific node or for complete tree. A custom message can also be specified in case of removing a node.
 9. Highlights the selected node with user specified class.
 10. Disable checkbox with the node if present.
+11. Exposed method to expand, collapse and toggle tree.
+12. Exposed methods for add, remove and check select a node.
 
 ### How to use
 1. Add jQuery file in your solution.
