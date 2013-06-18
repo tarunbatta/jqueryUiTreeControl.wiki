@@ -1,5 +1,5 @@
 ### Snapshot
-![BTechCo Tree Image](http://2.bp.blogspot.com/-sCBqJVCFG3Y/UbIw5VudxgI/AAAAAAAATSI/h_51AY620YI/s1600/jqueryui_btechco_tree.png)
+![BTechCo Tree Image](http://1.bp.blogspot.com/-kM36hWraFEs/Ub_I8cakjYI/AAAAAAAAACE/vR5NCm9e6JI/s1600/jqueryui_btechco_tree.png)
 
 ### Features
 1. Supported on all jQuery compliant browsers.
