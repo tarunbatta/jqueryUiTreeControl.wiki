@@ -27,7 +27,7 @@
     <div id="treeview">
     </div>
 ```
-2. Case where you want to populate the tree with a local JSON object. Define your variable and set the dataset proberty of the plugin,
+2. Case where you want to populate the tree with a local JSON/XML object. Define your variable and set the dataset proberty of the plugin,
 ```
  var data_obj = [{
             "root": [
@@ -92,7 +92,7 @@
             , dataformat: $treedataformat.Linear
         });
 ```
-3. Case where you need to fetch the data from a remote location of file. Use the url property to provide the location of your XML data object,
+3. Case where you need to fetch the data from a remote location of file. Use the url property to provide the location of your JSON/XML data object,
 ```
         $("#treeview").btechcotree({
             containerid: "treeview"
