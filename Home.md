@@ -27,7 +27,7 @@
     <div id="treeview">
     </div>
 ```
-2. Case where you want to populate the tree with a local JSON/XML object. Define your variable and set the dataset proberty of the plugin,
+2. Case where you want to populate the tree with a local JSON/XML object. Define your variable and set the dataset property of the plugin,
 ```
  var data_obj = [{
             "root": [
