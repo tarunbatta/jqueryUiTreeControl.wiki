@@ -14,6 +14,10 @@
 10. Disable checkbox with the node if present.
 11. Exposed method to expand, collapse and toggle tree.
 12. Exposed methods for add, remove and check select a node.
+13. Enables checkbox selection and standardization, [Credit] (https://github.com/AlexDrummer)
+a. Any checkbox can be selected via property in data object.
+b. If a parent is selected, to which no child is selected, the parent will be auto unselected. 
+c. If a child is selected, then its immediate parents will be automatically selected.
 
 ### How to use
 1. Add jQuery file in your solution.
