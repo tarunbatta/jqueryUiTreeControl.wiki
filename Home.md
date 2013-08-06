@@ -18,6 +18,7 @@
   * Any checkbox can be selected via property in data object.
   * If a parent is selected, to which no child is selected, the parent will be auto unselected. 
   * If a child is selected, then its immediate parents will be automatically selected.
+14. Shows the custom tooltip for every node.
 
 ### How to use
 1. Add jQuery file in your solution.
