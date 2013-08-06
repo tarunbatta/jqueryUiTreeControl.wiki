@@ -73,9 +73,9 @@ S.No. 	| Attribute Name	| Type		| Description
 7		| buttonadd			| boolean	| Whether to show add button at node level. This property overrides the show_button_add property at plugin level.
 8		| buttonremove		| boolean	| Whether to show remove button at node level. This property overrides the show_button_remove property at plugin level.
 9		| classnodeicon		| string	| Class to be specified for a node icon. This property overrides the class property at plugin level. The jquery-ui icons can be referred from [link](http://jquery-ui.googlecode.com/svn/tags/1.6rc5/tests/static/icons.html).
-9		| isdisabled		| boolean	| Specifies whether to disable the checkbox. This attribute can only be used along with buttoncheck attribute.
-10		| ischecked		| boolean	| Specifies whether to check/uncheck the checkbox. This attribute can only be used along with buttoncheck attribute.
-11		| tooltip		| string	| Sets the tooltip for the node.
+10		| isdisabled		| boolean	| Specifies whether to disable the checkbox. This attribute can only be used along with buttoncheck attribute.
+11		| ischecked		| boolean	| Specifies whether to check/uncheck the checkbox. This attribute can only be used along with buttoncheck attribute.
+12		| tooltip		| string	| Sets the tooltip for the node.
 
 ### Examples of Input Data to Tree
 1. JSON - Linear
